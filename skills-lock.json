@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "skills": {
+    "qna": {
+      "source": "/Users/nuno/dev/benchmark-framework/src/skills",
+      "sourceType": "local",
+      "computedHash": "065cd765419878e707f40f0210fe3c991f40a0789c7e5dba0156dc54bafb2582"
+    },
+    "read-source": {
+      "source": "witanlabs/witan-cli",
+      "sourceType": "github",
+      "computedHash": "18f0ca167fc655d84b7f0a508401ae58246172143213cbd3bdbe94f67c0365e6"
+    },
+    "witan-identity": {
+      "source": "/Users/nuno/dev/benchmark-framework/src/skills",
+      "sourceType": "local",
+      "computedHash": "7b4aa420fd724e373d14217c5d422f7ec69b9ec88097b975780b22937e7111ac"
+    },
+    "xlsx-code-mode": {
+      "source": "witanlabs/witan-cli",
+      "sourceType": "github",
+      "computedHash": "e14aada4b10d8da31c17531f9fb81ed97062e66029c7814988f029f230490d6b"
+    }
+  }
+}
